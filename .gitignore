@@ -1,3 +1,4 @@
 orders/*
 Requirements.md
 .env
+/__pycache__/

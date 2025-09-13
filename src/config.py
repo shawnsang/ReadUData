@@ -21,7 +21,9 @@ class Config:
     DEFAULT_MODEL: str = QWEN_PLUS_MODEL
     
     # Processing Configuration
-    MAX_TOKENS_PER_CHUNK: int = 1000
+    MAX_TOKENS_PER_CHUNK: int = 1000  # 保留用于兼容性
+    MAX_TOKENS_PER_EXTRACTION_CHUNK: int = 600  # 提取时每块的Token数
+    MAX_TOKENS_PER_VALIDATION_CHUNK: int = 2000  # 验证时每块的Token数
     MAX_FILE_SIZE_MB: int = 50
     
     # Supported file types
